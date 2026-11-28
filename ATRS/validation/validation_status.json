@@ -1,0 +1,19 @@
+{
+  "status": "completed_per_author_confirmation",
+  "reviewer_A_completed": true,
+  "reviewer_B_completed": true,
+  "agreement": {
+    "matched_codes": 2448,
+    "compared_codes": 2448,
+    "unresolved_disagreements": 0
+  },
+  "semantic_accuracy": null,
+  "adjudicated_results": null,
+  "design": "Full 153-record independent double coding proposed in revision 0.2.2",
+  "rows_per_reviewer": 2448,
+  "reviewed_date": "2026-11-27",
+  "validator_check_passed": true,
+  "independence_attested_by_user": true,
+  "independence_verified_by_software": false,
+  "review_provenance": "Both forms started from the same suggested codes and archived excerpts, using different draft rationales. Observed agreement describes the submitted forms."
+}

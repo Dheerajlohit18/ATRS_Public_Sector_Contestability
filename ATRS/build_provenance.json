@@ -1,0 +1,9 @@
+{
+  "revision": "0.2.2",
+  "date": "2026-11-27",
+  "code_fingerprint": "51438612118ed6e9ff29c6507a30e328f42b310c42eeda56ca0d38a0dede2b5d",
+  "fingerprint_method": "code cells joined by two newlines with fingerprint assignment normalized to <SELF>",
+  "historical_input_release": "history/Original_0.2.1_Verified_Kaggle.zip",
+  "new_execution_platform": "local",
+  "independent_human_validation": "pending"
+}

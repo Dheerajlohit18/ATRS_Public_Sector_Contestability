@@ -1,0 +1,8 @@
+variable,records_with_any_match,records_retaining_nonnegation_cue_match,records_lost,denominator,interpretation
+channel,16,15,1,153,lexical diagnostic; a negation cue is not a semantic negation judgment
+requirements,4,4,0,153,lexical diagnostic; a negation cue is not a semantic negation judgment
+reviewer,20,15,5,153,lexical diagnostic; a negation cue is not a semantic negation judgment
+scope,23,17,6,153,lexical diagnostic; a negation cue is not a semantic negation judgment
+timing,3,1,2,153,lexical diagnostic; a negation cue is not a semantic negation judgment
+remedy,6,5,1,153,lexical diagnostic; a negation cue is not a semantic negation judgment
+escalation,11,10,1,153,lexical diagnostic; a negation cue is not a semantic negation judgment

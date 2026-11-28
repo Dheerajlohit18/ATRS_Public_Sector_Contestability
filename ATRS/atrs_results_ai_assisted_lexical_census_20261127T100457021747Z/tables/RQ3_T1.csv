@@ -1,0 +1,6 @@
+decision_role,n,median_elements,median_words,production_n,v3_n,v4_n,analysis_status
+Determine,14,0.5,2820.0,9,7,7,AUTOMATED LEXICAL CENSUS | 153 published records
+Mixed cues,18,1.0,3327.0,10,11,5,AUTOMATED LEXICAL CENSUS | 153 published records
+Prioritize,22,0.0,2047.5,15,13,8,AUTOMATED LEXICAL CENSUS | 153 published records
+Recommend,17,0.0,2453.0,8,10,4,AUTOMATED LEXICAL CENSUS | 153 published records
+Unclear,82,0.0,2308.5,50,47,30,AUTOMATED LEXICAL CENSUS | 153 published records

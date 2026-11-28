@@ -1,0 +1,25 @@
+{
+  "revision": "0.2.2",
+  "local_execution_completed": true,
+  "kaggle_revision_0_2_2_executed": true,
+  "independent_human_validation": "The author confirmed both completed reviews. Agreement describes forms initialized with the same suggested codes. Independent coding from blank forms is not established by these files.",
+  "manuscript": "not included",
+  "publication_readiness": "pending",
+  "proposed_validation_population": 153,
+  "proposed_reviewers": 2,
+  "source_guide_retrieval": "Full author guide inaccessible",
+  "kaggle_verification": {
+    "notebook": "ATRS_0.2.2_Kaggle_Executed.ipynb",
+    "sha256": "1ddbbe15f2b30b989cd0cfc721ac3ba8bea557664c578167033ee550fa95e022",
+    "execution_completed_utc": "2026-11-27T17:43:38.606948+00:00",
+    "executed_code_cells": 12,
+    "source_cells_match": true,
+    "displayed_tables_matching_local_run": 16,
+    "exported_kaggle_zip": "Reported in the notebook output. The binary export was not supplied for comparison."
+  },
+  "target_journal": "Government Information Quarterly",
+  "remaining": [
+    "Confirm and document the validation design with the instructor, including whether full-corpus or sampled review is required and how shared draft suggestions were handled.",
+    "Finish the manuscript, check novelty and journal submission requirements, and complete co-author review."
+  ]
+}

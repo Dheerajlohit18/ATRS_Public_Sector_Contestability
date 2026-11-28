@@ -1,0 +1,134 @@
+[
+  {
+    "url": "https://digital.nhs.uk/coronavirus/risk-assessment/clinical-tool/guidance-for-clinicians",
+    "retrieved_utc": "2026-11-09T18:21:11.462635+00:00",
+    "review_status": "Retrieval failed; do not treat error page as guidance",
+    "status_code": 403,
+    "final_url": "https://digital.nhs.uk/coronavirus/risk-assessment/clinical-tool/guidance-for-clinicians",
+    "content_type": "text/html; charset=UTF-8",
+    "sha256": "82ac19c4610284ce2ca7cd9abe05473c772ab2376d64cd343a215f4e1702b818",
+    "path": "6ccadedbe867dd74d152.html",
+    "text_path": "6ccadedbe867dd74d152.txt"
+  },
+  {
+    "url": "https://www.dorsetcouncil.gov.uk/w/how-to-complain-about-social-care-services?p_l_back_url=%2Fsearch%3Fq%3Dcomplain",
+    "retrieved_utc": "2026-11-09T18:21:11.462862+00:00",
+    "review_status": "Retrieval failed; do not treat error page as guidance",
+    "status_code": 403,
+    "final_url": "https://www.dorsetcouncil.gov.uk/w/how-to-complain-about-social-care-services?p_l_back_url=%2Fsearch%3Fq%3Dcomplain",
+    "content_type": "text/html; charset=UTF-8",
+    "sha256": "4456752e55273ccf2919c42adebaccce6a7cf8da4c419326a9a4e89ea0152a77",
+    "path": "82acbf10ae85d53202fb.html",
+    "text_path": "82acbf10ae85d53202fb.txt"
+  },
+  {
+    "url": "https://www.gov.uk/appeal-benefit-decision",
+    "retrieved_utc": "2026-11-09T18:21:11.462938+00:00",
+    "review_status": "AI contextual reading recorded; not independently human validated",
+    "status_code": 200,
+    "final_url": "https://www.gov.uk/appeal-benefit-decision",
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "82486e4a45363fb54dfe2c3bdbc83c1dad3d64b52e5dafa87243f6d3481c14cd",
+    "path": "6275deec68e8e7111541.html",
+    "text_path": "6275deec68e8e7111541.txt"
+  },
+  {
+    "url": "https://www.gov.uk/defend-your-intellectual-property/get-help-and-advice",
+    "retrieved_utc": "2026-11-09T18:21:11.463030+00:00",
+    "review_status": "AI contextual reading recorded; not independently human validated",
+    "status_code": 200,
+    "final_url": "https://www.gov.uk/defend-your-intellectual-property/get-help-and-advice",
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "d3b3b2a768697210a02950c7ac466e64365e2d8364a0141106cda0efba1a83ce",
+    "path": "55081022c66a94ef1bb4.html",
+    "text_path": "55081022c66a94ef1bb4.txt"
+  },
+  {
+    "url": "https://www.gov.uk/government/organisations/office-of-the-public-guardian/about/complaints-procedure",
+    "retrieved_utc": "2026-11-09T18:21:11.463086+00:00",
+    "review_status": "AI contextual reading recorded; not independently human validated",
+    "status_code": 200,
+    "final_url": "https://www.gov.uk/government/organisations/office-of-the-public-guardian/about/complaints-procedure",
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "bb253e927d07f5db115c62e2c75b41fc31fbe3e59d69b6c5f7beb9ad3912683a",
+    "path": "98bd5758cf0543172759.html",
+    "text_path": "98bd5758cf0543172759.txt"
+  },
+  {
+    "url": "https://www.gov.uk/government/publications/complain-about-ofsted",
+    "retrieved_utc": "2026-11-09T18:21:11.463136+00:00",
+    "review_status": "AI contextual reading recorded; not independently human validated",
+    "status_code": 200,
+    "final_url": "https://www.gov.uk/government/publications/complain-about-ofsted",
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "ac3317b770129a85f4c9b3cf2ff3137ba5a78141ea82ce06bb258e1ed5723abd",
+    "path": "ce0c4d6e508abb43c59d.html",
+    "text_path": "ce0c4d6e508abb43c59d.txt"
+  },
+  {
+    "url": "https://www.gov.uk/government/publications/dbs-barring-appeals/dbs-barring-appeals",
+    "retrieved_utc": "2026-11-09T18:21:11.669717+00:00",
+    "review_status": "AI contextual reading recorded; not independently human validated",
+    "status_code": 200,
+    "final_url": "https://www.gov.uk/government/publications/dbs-barring-appeals/dbs-barring-appeals",
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "194410a95c43068a41d245094709e20cc6c3dfda1ba6c0fe8e7452c1552708c7",
+    "path": "142e97fe1a914fbefb37.html",
+    "text_path": "142e97fe1a914fbefb37.txt"
+  },
+  {
+    "url": "https://www.gov.uk/government/publications/min-690-guidance-on-the-mca-oral-examination-booking-the-issue-of-notices-of-eligibility-noes-and-the-online-oral-examination-processes/min-690-guidance-on-the-mca-oral-examination-booking-the-issue-of-notices-of-eligibility-noes-and-the-online-oral-examination-processes",
+    "retrieved_utc": "2026-11-09T18:21:11.676246+00:00",
+    "review_status": "AI contextual reading recorded; not independently human validated",
+    "status_code": 200,
+    "final_url": "https://www.gov.uk/government/publications/min-690-guidance-on-the-mca-oral-examination-booking-the-issue-of-notices-of-eligibility-noes-and-the-online-oral-examination-processes/min-690-guidance-on-the-mca-oral-examination-booking-the-issue-of-notices-of-eligibility-noes-and-the-online-oral-examination-processes",
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "db94cf69a3b806fbc215f420a6b76192c5c84918ae0f4713d71180d6e7abc426",
+    "path": "af089c5fe170f4808dbe.html",
+    "text_path": "af089c5fe170f4808dbe.txt"
+  },
+  {
+    "url": "https://www.gov.uk/government/publications/packuk-extended-producer-responsibility-packaging-appeals-process",
+    "retrieved_utc": "2026-11-09T18:21:11.971247+00:00",
+    "review_status": "AI contextual reading recorded; not independently human validated",
+    "status_code": 200,
+    "final_url": "https://www.gov.uk/government/publications/packuk-extended-producer-responsibility-packaging-appeals-process",
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "120e3ba196254c4845088018876f55be8910dff3730c5d6c4b72b02de818c45c",
+    "path": "35a654739231338dd87e.html",
+    "text_path": "35a654739231338dd87e.txt"
+  },
+  {
+    "url": "https://www.gov.uk/the-warm-home-discount-scheme",
+    "retrieved_utc": "2026-11-09T18:21:11.974775+00:00",
+    "review_status": "AI contextual reading recorded; not independently human validated",
+    "status_code": 200,
+    "final_url": "https://www.gov.uk/the-warm-home-discount-scheme",
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "44fa50da1c956053c46c7f430327bd09d91dff54962692e0068ad200b5996b55",
+    "path": "cefcbfdf40132c146647.html",
+    "text_path": "cefcbfdf40132c146647.txt"
+  },
+  {
+    "url": "https://www.organdonation.nhs.uk/contact/",
+    "retrieved_utc": "2026-11-09T18:21:12.135297+00:00",
+    "review_status": "AI contextual reading recorded; not independently human validated",
+    "status_code": 200,
+    "final_url": "https://www.organdonation.nhs.uk/contact/",
+    "content_type": "text/html; charset=utf-8",
+    "sha256": "25a239b271a95b174658bb1838bdc4e6a10469dccddf6b02dc5df1cf1bc6d5e3",
+    "path": "1c844a0da62c0fbb0a23.html",
+    "text_path": "1c844a0da62c0fbb0a23.txt"
+  },
+  {
+    "url": "https://www.smallbusinesscommissioner.gov.uk/contact-us/",
+    "retrieved_utc": "2026-11-09T18:21:12.138406+00:00",
+    "review_status": "AI contextual reading recorded; not independently human validated",
+    "status_code": 200,
+    "final_url": "https://www.smallbusinesscommissioner.gov.uk/contact-us/",
+    "content_type": "text/html; charset=UTF-8",
+    "sha256": "bcb4f04b7365e327d44dea31d8ca82051344b69616d11cde8f63a7865f636987",
+    "path": "83aebea1c1b9bed94736.html",
+    "text_path": "83aebea1c1b9bed94736.txt"
+  }
+]

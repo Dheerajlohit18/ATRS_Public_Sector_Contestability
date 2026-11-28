@@ -1,0 +1,36 @@
+element,positive,n_records,analysis_denominator,denominator_basis,percent,decision_role
+Channel wording,4,14,14,all published records in the stated subset,28.57142857142857,Determine
+Submission wording,2,14,14,all published records in the stated subset,14.285714285714285,Determine
+Reviewer wording,4,14,14,all published records in the stated subset,28.57142857142857,Determine
+Review scope wording,6,14,14,all published records in the stated subset,42.857142857142854,Determine
+Timing wording,2,14,14,all published records in the stated subset,14.285714285714285,Determine
+Remedy wording,1,14,14,all published records in the stated subset,7.142857142857142,Determine
+Escalation wording,0,14,14,all published records in the stated subset,0.0,Determine
+Channel wording,4,18,18,all published records in the stated subset,22.22222222222222,Mixed cues
+Submission wording,0,18,18,all published records in the stated subset,0.0,Mixed cues
+Reviewer wording,7,18,18,all published records in the stated subset,38.88888888888889,Mixed cues
+Review scope wording,4,18,18,all published records in the stated subset,22.22222222222222,Mixed cues
+Timing wording,0,18,18,all published records in the stated subset,0.0,Mixed cues
+Remedy wording,1,18,18,all published records in the stated subset,5.555555555555555,Mixed cues
+Escalation wording,3,18,18,all published records in the stated subset,16.666666666666664,Mixed cues
+Channel wording,0,22,22,all published records in the stated subset,0.0,Prioritize
+Submission wording,0,22,22,all published records in the stated subset,0.0,Prioritize
+Reviewer wording,0,22,22,all published records in the stated subset,0.0,Prioritize
+Review scope wording,0,22,22,all published records in the stated subset,0.0,Prioritize
+Timing wording,0,22,22,all published records in the stated subset,0.0,Prioritize
+Remedy wording,0,22,22,all published records in the stated subset,0.0,Prioritize
+Escalation wording,0,22,22,all published records in the stated subset,0.0,Prioritize
+Channel wording,1,17,17,all published records in the stated subset,5.88235294117647,Recommend
+Submission wording,0,17,17,all published records in the stated subset,0.0,Recommend
+Reviewer wording,0,17,17,all published records in the stated subset,0.0,Recommend
+Review scope wording,2,17,17,all published records in the stated subset,11.76470588235294,Recommend
+Timing wording,0,17,17,all published records in the stated subset,0.0,Recommend
+Remedy wording,0,17,17,all published records in the stated subset,0.0,Recommend
+Escalation wording,0,17,17,all published records in the stated subset,0.0,Recommend
+Channel wording,7,82,82,all published records in the stated subset,8.536585365853659,Unclear
+Submission wording,2,82,82,all published records in the stated subset,2.4390243902439024,Unclear
+Reviewer wording,9,82,82,all published records in the stated subset,10.975609756097562,Unclear
+Review scope wording,11,82,82,all published records in the stated subset,13.414634146341465,Unclear
+Timing wording,1,82,82,all published records in the stated subset,1.2195121951219512,Unclear
+Remedy wording,4,82,82,all published records in the stated subset,4.878048780487805,Unclear
+Escalation wording,8,82,82,all published records in the stated subset,9.75609756097561,Unclear

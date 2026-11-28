@@ -1,0 +1,8 @@
+variable,single_sentence_records,single_or_adjacent_sentence_records,additional_records,denominator,interpretation
+channel,16,24,8,153,wording/window sensitivity; not a semantic correction
+requirements,4,7,3,153,wording/window sensitivity; not a semantic correction
+reviewer,20,30,10,153,wording/window sensitivity; not a semantic correction
+scope,23,25,2,153,wording/window sensitivity; not a semantic correction
+timing,3,4,1,153,wording/window sensitivity; not a semantic correction
+remedy,6,7,1,153,wording/window sensitivity; not a semantic correction
+escalation,11,11,0,153,wording/window sensitivity; not a semantic correction

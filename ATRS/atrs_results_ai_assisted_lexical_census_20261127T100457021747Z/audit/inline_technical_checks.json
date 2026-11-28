@@ -1,0 +1,70 @@
+{
+  "checks": [
+    {
+      "check": "Frozen population and unique records",
+      "passed": true
+    },
+    {
+      "check": "All primary excerpts found in archived records",
+      "passed": true
+    },
+    {
+      "check": "Evidence and numerical indicator agree channel",
+      "passed": true
+    },
+    {
+      "check": "Evidence and numerical indicator agree requirements",
+      "passed": true
+    },
+    {
+      "check": "Evidence and numerical indicator agree reviewer",
+      "passed": true
+    },
+    {
+      "check": "Evidence and numerical indicator agree scope",
+      "passed": true
+    },
+    {
+      "check": "Evidence and numerical indicator agree timing",
+      "passed": true
+    },
+    {
+      "check": "Evidence and numerical indicator agree remedy",
+      "passed": true
+    },
+    {
+      "check": "Evidence and numerical indicator agree escalation",
+      "passed": true
+    },
+    {
+      "check": "Count equals sum of indicators",
+      "passed": true
+    },
+    {
+      "check": "RQ2 category counts reconcile",
+      "passed": true
+    },
+    {
+      "check": "RQ5 joint counts reconcile",
+      "passed": true
+    },
+    {
+      "check": "Window diagnostic bounded and monotone",
+      "passed": true
+    },
+    {
+      "check": "Negation diagnostic bounded",
+      "passed": true
+    },
+    {
+      "check": "Guidance retrieval failures remain explicit",
+      "passed": true
+    },
+    {
+      "check": "Twenty main outputs and four per RQ",
+      "passed": true
+    }
+  ],
+  "passed": 16,
+  "scope": "Execution and traceability, not semantic validity or publication approval"
+}

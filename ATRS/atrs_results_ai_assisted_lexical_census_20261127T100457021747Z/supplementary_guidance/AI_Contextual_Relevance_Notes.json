@@ -1,0 +1,149 @@
+{
+  "scope": "Supplementary contextual reading of the ten retrieved direct-link pages; two unavailable. Not exhaustive, not legal advice, not a semantic gold standard. Later pages do not alter frozen record-level lexical measures.",
+  "notes": [
+    {
+      "url": "https://digital.nhs.uk/coronavirus/risk-assessment/clinical-tool/guidance-for-clinicians",
+      "source_file": "6ccadedbe867dd74d152.txt",
+      "source_html_sha256": "82ac19c4610284ce2ca7cd9abe05473c772ab2376d64cd343a215f4e1702b818",
+      "source_retrieved_utc": "2026-11-09T18:21:11.462635+00:00",
+      "reviewer_type": "AI assistant",
+      "independent_human_validation": false,
+      "context_category": "Unavailable",
+      "note": "HTTP 403. Error page excluded from substantive contextual assessment. No inference about the underlying route.",
+      "supporting_text_lines": "none",
+      "used_in_record_indicators": false
+    },
+    {
+      "url": "https://www.dorsetcouncil.gov.uk/w/how-to-complain-about-social-care-services?p_l_back_url=%2Fsearch%3Fq%3Dcomplain",
+      "source_file": "82acbf10ae85d53202fb.txt",
+      "source_html_sha256": "4456752e55273ccf2919c42adebaccce6a7cf8da4c419326a9a4e89ea0152a77",
+      "source_retrieved_utc": "2026-11-09T18:21:11.462862+00:00",
+      "reviewer_type": "AI assistant",
+      "independent_human_validation": false,
+      "context_category": "Unavailable",
+      "note": "HTTP 403. Error page excluded from substantive contextual assessment. No inference about the underlying route.",
+      "supporting_text_lines": "none",
+      "used_in_record_indicators": false
+    },
+    {
+      "url": "https://www.gov.uk/appeal-benefit-decision",
+      "source_file": "6275deec68e8e7111541.txt",
+      "source_html_sha256": "82486e4a45363fb54dfe2c3bdbc83c1dad3d64b52e5dafa87243f6d3481c14cd",
+      "source_retrieved_utc": "2026-11-09T18:21:11.462938+00:00",
+      "reviewer_type": "AI assistant",
+      "independent_human_validation": false,
+      "context_category": "Benefit-decision appeal overview",
+      "note": "Context relevant to the linked ESA record. Describes benefit-entitlement appeals, mandatory reconsideration and tribunal review. Does not establish that every output of the linked algorithm is independently appealable. Filing deadlines are not response times.",
+      "supporting_text_lines": "64-76",
+      "used_in_record_indicators": false
+    },
+    {
+      "url": "https://www.gov.uk/defend-your-intellectual-property/get-help-and-advice",
+      "source_file": "55081022c66a94ef1bb4.txt",
+      "source_html_sha256": "d3b3b2a768697210a02950c7ac466e64365e2d8364a0141106cda0efba1a83ce",
+      "source_retrieved_utc": "2026-11-09T18:21:11.463030+00:00",
+      "reviewer_type": "AI assistant",
+      "independent_human_validation": false,
+      "context_category": "General intellectual-property help and advice",
+      "note": "An advice/signposting page. Its presence does not establish a procedure to contest a particular algorithmic decision.",
+      "supporting_text_lines": "all",
+      "used_in_record_indicators": false
+    },
+    {
+      "url": "https://www.gov.uk/government/organisations/office-of-the-public-guardian/about/complaints-procedure",
+      "source_file": "98bd5758cf0543172759.txt",
+      "source_html_sha256": "bb253e927d07f5db115c62e2c75b41fc31fbe3e59d69b6c5f7beb9ad3912683a",
+      "source_retrieved_utc": "2026-11-09T18:21:11.463086+00:00",
+      "reviewer_type": "AI assistant",
+      "independent_human_validation": false,
+      "context_category": "Institutional service complaints",
+      "note": "OPG service complaints are described, with escalation. The page expressly separates OPG services from Court of Protection and High Court decisions and processes. Do not extend this service route to those decisions.",
+      "supporting_text_lines": "75-116",
+      "used_in_record_indicators": false
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/complain-about-ofsted",
+      "source_file": "ce0c4d6e508abb43c59d.txt",
+      "source_html_sha256": "ac3317b770129a85f4c9b3cf2ff3137ba5a78141ea82ce06bb258e1ed5723abd",
+      "source_retrieved_utc": "2026-11-09T18:21:11.463136+00:00",
+      "reviewer_type": "AI assistant",
+      "independent_human_validation": false,
+      "context_category": "Ofsted complaints publication landing page",
+      "note": "Signposts complaints guidance and provides institutional context. The landing page alone is insufficient to establish a complete decision-specific review route for either linked tool. Linked child documents were not exhaustively retrieved.",
+      "supporting_text_lines": "all",
+      "used_in_record_indicators": false
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/dbs-barring-appeals/dbs-barring-appeals",
+      "source_file": "142e97fe1a914fbefb37.txt",
+      "source_html_sha256": "194410a95c43068a41d245094709e20cc6c3dfda1ba6c0fe8e7452c1552708c7",
+      "source_retrieved_utc": "2026-11-09T18:21:11.669717+00:00",
+      "reviewer_type": "AI assistant",
+      "independent_human_validation": false,
+      "context_category": "Decision-specific barring appeals",
+      "note": "Relevant to barring decisions. Permission and grounds restrictions apply; the text does not establish an unconditional appeal right for every action or algorithm output. The filing period must not be recoded as a response-time commitment.",
+      "supporting_text_lines": "all",
+      "used_in_record_indicators": false
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/min-690-guidance-on-the-mca-oral-examination-booking-the-issue-of-notices-of-eligibility-noes-and-the-online-oral-examination-processes/min-690-guidance-on-the-mca-oral-examination-booking-the-issue-of-notices-of-eligibility-noes-and-the-online-oral-examination-processes",
+      "source_file": "af089c5fe170f4808dbe.txt",
+      "source_html_sha256": "db94cf69a3b806fbc215f420a6b76192c5c84918ae0f4713d71180d6e7abc426",
+      "source_retrieved_utc": "2026-11-09T18:21:11.676246+00:00",
+      "reviewer_type": "AI assistant",
+      "independent_human_validation": false,
+      "context_category": "Examination appeal guidance with exclusions",
+      "note": "Contains distinct Part A, Part B and malpractice procedures, review actors and possible reversal. Also excludes specified marginal-score and equipment/connectivity circumstances. Applicability depends on decision type; no blanket availability conclusion. Later page text is not evidence of the October snapshot wording.",
+      "supporting_text_lines": "208-241;323-339",
+      "used_in_record_indicators": false
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/packuk-extended-producer-responsibility-packaging-appeals-process",
+      "source_file": "35a654739231338dd87e.txt",
+      "source_html_sha256": "120e3ba196254c4845088018876f55be8910dff3730c5d6c4b72b02de818c45c",
+      "source_retrieved_utc": "2026-11-09T18:21:11.971247+00:00",
+      "reviewer_type": "AI assistant",
+      "independent_human_validation": false,
+      "context_category": "PackUK appeals publication landing page",
+      "note": "Relevant institutional context for packaging decisions. This landing page is not itself a complete operational appeal protocol, and does not establish a citizen-level route for every algorithm output.",
+      "supporting_text_lines": "all",
+      "used_in_record_indicators": false
+    },
+    {
+      "url": "https://www.gov.uk/the-warm-home-discount-scheme",
+      "source_file": "cefcbfdf40132c146647.txt",
+      "source_html_sha256": "44fa50da1c956053c46c7f430327bd09d91dff54962692e0068ad200b5996b55",
+      "source_retrieved_utc": "2026-11-09T18:21:11.974775+00:00",
+      "reviewer_type": "AI assistant",
+      "independent_human_validation": false,
+      "context_category": "Scheme information overview",
+      "note": "Warm Home Discount eligibility and scheme information provide context. An overview is not a complete decision-specific challenge protocol; do not infer a review process from the link alone.",
+      "supporting_text_lines": "all",
+      "used_in_record_indicators": false
+    },
+    {
+      "url": "https://www.organdonation.nhs.uk/contact/",
+      "source_file": "1c844a0da62c0fbb0a23.txt",
+      "source_html_sha256": "25a239b271a95b174658bb1838bdc4e6a10469dccddf6b02dc5df1cf1bc6d5e3",
+      "source_retrieved_utc": "2026-11-09T18:21:12.135297+00:00",
+      "reviewer_type": "AI assistant",
+      "independent_human_validation": false,
+      "context_category": "General contact and complaints signposting",
+      "note": "The page signposts complaints and contact routes. It does not by itself establish review of an organ-allocation decision or an automatic right to reverse a model output.",
+      "supporting_text_lines": "63-96",
+      "used_in_record_indicators": false
+    },
+    {
+      "url": "https://www.smallbusinesscommissioner.gov.uk/contact-us/",
+      "source_file": "83aebea1c1b9bed94736.txt",
+      "source_html_sha256": "bcb4f04b7365e327d44dea31d8ca82051344b69616d11cde8f63a7865f636987",
+      "source_retrieved_utc": "2026-11-09T18:21:12.138406+00:00",
+      "reviewer_type": "AI assistant",
+      "independent_human_validation": false,
+      "context_category": "General contact and enquiry complaints",
+      "note": "Signposts complaints about handling an enquiry. Does not establish a route for challenging the calculator result itself.",
+      "supporting_text_lines": "all",
+      "used_in_record_indicators": false
+    }
+  ]
+}

@@ -1,0 +1,582 @@
+{
+  "revision": "0.2.2",
+  "files": [
+    {
+      "path": "ATRS_0.2.2_Kaggle_Executed.ipynb",
+      "bytes": 2193934,
+      "sha256": "1ddbbe15f2b30b989cd0cfc721ac3ba8bea557664c578167033ee550fa95e022"
+    },
+    {
+      "path": "ATRS_0.2.2_Local_Executed.ipynb",
+      "bytes": 2204154,
+      "sha256": "8755bd559ebb9a872eab3badfacf9f75d4a46c899b303aa0f0df36ae405d824b"
+    },
+    {
+      "path": "ATRS_0.2.2_Source.ipynb",
+      "bytes": 389172,
+      "sha256": "b2e11382bdeb1e9256c9cf328a292961f897dfe8720055b86947ad9331962233"
+    },
+    {
+      "path": "ATRS_Kaggle_Input.zip",
+      "bytes": 5570147,
+      "sha256": "6e7314224db0f7180092ce0f60ee8791bdf7d58a205c6413541a7cb1558c08dc"
+    },
+    {
+      "path": "ATRS_Revised_Research_Proposal.docx",
+      "bytes": 460751,
+      "sha256": "34693159f54297bded5b8d1a90dc5e7b7b29ebecee3ba5f55fae45913c1e9e63"
+    },
+    {
+      "path": "ATRS_results_ai_assisted_census.zip",
+      "bytes": 1824621,
+      "sha256": "a34083b6f4cfebbf3ec51566ee6d0c72b74724f393777b6283bdbeddff494187"
+    },
+    {
+      "path": "Changes_from_0.2.1.csv",
+      "bytes": 192,
+      "sha256": "b5fd132dcd706ff8c8348870f21c19f868b1bc8bedafa74f2f7a64afee8c3126"
+    },
+    {
+      "path": "Linked_Guidance_Archive.zip",
+      "bytes": 237463,
+      "sha256": "805cb7734c14be17dac558e3fb307babfb2a0ab8cb94462998815f0b54e9e5af"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5678,
+      "sha256": "2ed9808dec34446afcb03121aa74f4fa0b62e837004edead88bf5162aa9076c2"
+    },
+    {
+      "path": "RIGHTS.md",
+      "bytes": 772,
+      "sha256": "7ce50a7696f8f343611cd2880fcde721a31ec065d3ec75056192310aafddc2eb"
+    },
+    {
+      "path": "Target_Journal.txt",
+      "bytes": 189,
+      "sha256": "a164c56c7adad1c6e622f3552a5c560d54889ce80ea56bf85bfaa7a8d66b4cb2"
+    },
+    {
+      "path": "Technical_Review.md",
+      "bytes": 2985,
+      "sha256": "54d9c70af1ab97458c2b7f53e4fb60d97e83f15b9562763ae61876ad236793a3"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/README.md",
+      "bytes": 484,
+      "sha256": "8ac3f4169b7f3796f46b19695c95ee56470d0c9a62739c8f937599322f6a8917"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/artifact_manifest.csv",
+      "bytes": 5129,
+      "sha256": "1b8b5244f78795bbae88301a077e066259ce848bd454fbee21b7bd1d7b9b0c54"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/audit/adjacent_sentence_evidence.csv",
+      "bytes": 109594,
+      "sha256": "4f7b3cafa05df79e157266cfc1ec14e1412620cf44913011cbe6cf891876f3e2"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/audit/adjacent_sentence_sensitivity.csv",
+      "bytes": 633,
+      "sha256": "51086453b38d6a133da95118767d5be3572c88935f67c596bdf1b43b749711ca"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/audit/analysis_records.csv",
+      "bytes": 950123,
+      "sha256": "51c8da4f19aa56df46c317faff240216cafcbbb1fa7fc31e2f5c0c26edc1c217"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/audit/diagnostic_interpretation.txt",
+      "bytes": 297,
+      "sha256": "3ca2d764cc5bae027ed2e05d33798cb30c22ab4d5d0506d3837b654b249e644b"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/audit/inline_technical_checks.json",
+      "bytes": 1609,
+      "sha256": "25c8d891f2ce8c964792a57bb2191da241001270652d0ad883c341b98992fc05"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/audit/input_hash_checks.csv",
+      "bytes": 9458,
+      "sha256": "705891306729f34f4ca992693037cb861393b2f275d5d6c3d3f56eac697b3bad"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/audit/machine_candidates_NOT_HUMAN_CODES.csv",
+      "bytes": 30374,
+      "sha256": "ad1d765bfe4c5cb705aa2eb5b13f33ddb04525cd184e711945b4d3c2b16f71a5"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/audit/machine_evidence.csv",
+      "bytes": 130785,
+      "sha256": "c808bdf8ce485234aa0cdad7405b0a32c61260f8282edeca4ac7810b8b591fbf"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/audit/negation_cue_sensitivity.csv",
+      "bytes": 748,
+      "sha256": "4644febeaa1c53b71a5bc2c5287def97125914bc578cd168e4afd4142d678f17"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/audit/rule_catalogue.csv",
+      "bytes": 2314,
+      "sha256": "ddfd671cc941dbc4ddbbba78308de727c59b6e91f37c9a4d60a2b8f020b1021a"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/captions.md",
+      "bytes": 4696,
+      "sha256": "5c63f22f4b169b5616b49861fd406e1ae1fa25936cb1835ad3b3746bd7503292"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/checksums.csv",
+      "bytes": 8306,
+      "sha256": "1af33917d8be6f11fdd38902e7bd9fbc63984bb3c03536842a1a0f5bc9c308ef"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/figures/RQ1_F1.pdf",
+      "bytes": 14395,
+      "sha256": "3a5e198eacc1ae73eff6299d72267a64ff5edca403629993dce12479c7100ecc"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/figures/RQ1_F1.png",
+      "bytes": 95414,
+      "sha256": "16d5719db35694300bd28ea39d2fcbae39d10923152f7edba7162f0e68348d60"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/figures/RQ1_F2.pdf",
+      "bytes": 13602,
+      "sha256": "8b65733383fc3fac8c18172bc4d71f88b0a6b29da785937bc5754a974a75c659"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/figures/RQ1_F2.png",
+      "bytes": 77263,
+      "sha256": "b83140616c668d5ec00f02b687631156ca842aef95008a1a2a000f5389d75352"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/figures/RQ2_F1.pdf",
+      "bytes": 20105,
+      "sha256": "402d29950fd8c67ddd68af3a056d327869f9be6d56ecbf5ea82e70b363c259a0"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/figures/RQ2_F1.png",
+      "bytes": 162868,
+      "sha256": "255b623f0a843c5618691098a5eb3e3f5164d36cad1a60436cb352a5ccb717cd"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/figures/RQ2_F2.pdf",
+      "bytes": 19984,
+      "sha256": "075f99ce44d4e2685a503d664e774861ad595cd882bd305b95a7f1ac03894051"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/figures/RQ2_F2.png",
+      "bytes": 156774,
+      "sha256": "e06d9d934c16e510283e91ee2674cfb9a5a47ec892538050b1f838b26ff8f5ab"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/figures/RQ3_F1.pdf",
+      "bytes": 26282,
+      "sha256": "efc12eeb512dcc77f0ea3ba009b786eaab456341e096e07f2971ba00aec7177e"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/figures/RQ3_F1.png",
+      "bytes": 170717,
+      "sha256": "9397681b567d141cb3e51c3200ae338c680233ae203c33b7385ba0de2269eca1"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/figures/RQ3_F2.pdf",
+      "bytes": 17387,
+      "sha256": "5c43d48e563ddb1912332019fb9c70d7c30bbf84704644e6751f53f154e126a9"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/figures/RQ3_F2.png",
+      "bytes": 115038,
+      "sha256": "7522564a5492161ba2ded94f31cdd461e4ce691fe4624fed76953a6a411d4cbb"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/figures/RQ4_F1.pdf",
+      "bytes": 17379,
+      "sha256": "88b55f5bf89824857c1781fada102b9418b93f130454f81b25ff4bd616c4da8f"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/figures/RQ4_F1.png",
+      "bytes": 104815,
+      "sha256": "d091afd3cb21178f03c25ab905d1f16e205ea9f54f23ccce4170723e1034e88a"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/figures/RQ4_F2.pdf",
+      "bytes": 17635,
+      "sha256": "8b08beb0413d7744acc59ceb2958fb5618173618208ef705d3652c766d82e19d"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/figures/RQ4_F2.png",
+      "bytes": 114443,
+      "sha256": "502d8ff3163edca9653037f4da7910e822ab717294212847790ef96a80a464de"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/figures/RQ5_F1.pdf",
+      "bytes": 16931,
+      "sha256": "6a931e6060a5709d08298a5b817c026b322307d5c4241bc6688694238a3f18c9"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/figures/RQ5_F1.png",
+      "bytes": 89898,
+      "sha256": "8c69131129072bb925ee7b62752ce332fde43781b249da5fb8926488c37fb4fe"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/figures/RQ5_F2.pdf",
+      "bytes": 19902,
+      "sha256": "90e170b0046041688834d7c3599e550c16b83091f2b9ccf524d74237f81be4d3"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/figures/RQ5_F2.png",
+      "bytes": 180791,
+      "sha256": "3ca80c615278d70bbefa3cdd0d1d22382e0f46530a546e057a2ab5f46ffdd398"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/plot_data/RQ1_F1.csv",
+      "bytes": 702,
+      "sha256": "98275ccf2b909027ef42e584b78168364ac5269434691b57dee99fe367f61d3c"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/plot_data/RQ1_F2.csv",
+      "bytes": 122,
+      "sha256": "ed38b57f1b3cf4040e655fc04548d5a0a0a5e1adce754ab3796e3b53233113b3"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/plot_data/RQ2_F1.csv",
+      "bytes": 342,
+      "sha256": "a37d295e000c67f9bdc6996beb9386fd53bd5033349e1b0405b69f22f4abcd40"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/plot_data/RQ2_F2.csv",
+      "bytes": 318,
+      "sha256": "173cd38b8bb5d8ca162d2f0aeb8377b768c70787e75a38dbc42c4d5ea026ff9b"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/plot_data/RQ3_F1.csv",
+      "bytes": 3260,
+      "sha256": "89717988309bca0dc42fdb4c744e184df2309ceafba54807bb30ab10921ada71"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/plot_data/RQ3_F2.csv",
+      "bytes": 7411,
+      "sha256": "31ed0b88518a07deb2b5dc1711b69d1f94c640c07849bac938a570d64d5201cf"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/plot_data/RQ4_F1.csv",
+      "bytes": 8963,
+      "sha256": "b70e999c61ca1eb5dfbb36ca9ba8b69f2e6574a424a87e42444864b5206107a0"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/plot_data/RQ4_F2.csv",
+      "bytes": 9710,
+      "sha256": "2ce2203cb8dad08fbda9d4f80e2eef7a5e2d7045408b5977c4a768dec48a060c"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/plot_data/RQ5_F1.csv",
+      "bytes": 74,
+      "sha256": "c04c2c4017c939c7ffa94250713bfbdbc284d73c6dabce5d4543bce815baacdd"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/plot_data/RQ5_F2.csv",
+      "bytes": 3299,
+      "sha256": "2e40b9652b9bef0d5da9fcd7f01fa6e6d195936ca84db20d1348ebe18a1d45eb"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/run_metadata.json",
+      "bytes": 1508,
+      "sha256": "b02306eb1f89396ff8802c1c38972fb15ef284e3f9aefdea80dc4f1d6d5d97f8"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/supplementary_guidance/142e97fe1a914fbefb37.html",
+      "bytes": 72005,
+      "sha256": "194410a95c43068a41d245094709e20cc6c3dfda1ba6c0fe8e7452c1552708c7"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/supplementary_guidance/142e97fe1a914fbefb37.txt",
+      "bytes": 6721,
+      "sha256": "8a159ade12de2ad24ce391d4d585a0a3d2e3a33910e89ae46d4d330d889ec3c3"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/supplementary_guidance/1c844a0da62c0fbb0a23.html",
+      "bytes": 45368,
+      "sha256": "25a239b271a95b174658bb1838bdc4e6a10469dccddf6b02dc5df1cf1bc6d5e3"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/supplementary_guidance/1c844a0da62c0fbb0a23.txt",
+      "bytes": 3852,
+      "sha256": "3bdaa21598f1ff31565b3b8d4d1f67fb12345f858594bf8cb0e52743577aebc0"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/supplementary_guidance/35a654739231338dd87e.html",
+      "bytes": 70252,
+      "sha256": "120e3ba196254c4845088018876f55be8910dff3730c5d6c4b72b02de818c45c"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/supplementary_guidance/35a654739231338dd87e.txt",
+      "bytes": 4283,
+      "sha256": "305d5d980b3749acbf85a414f7cc68150a41ca22238a052ee0997744c1ed3b37"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/supplementary_guidance/55081022c66a94ef1bb4.html",
+      "bytes": 76313,
+      "sha256": "d3b3b2a768697210a02950c7ac466e64365e2d8364a0141106cda0efba1a83ce"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/supplementary_guidance/55081022c66a94ef1bb4.txt",
+      "bytes": 4389,
+      "sha256": "512911ba62e8f2af4cbc743f94577d63f5e1fca59279660f5a3ff8acb7294104"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/supplementary_guidance/6275deec68e8e7111541.html",
+      "bytes": 108162,
+      "sha256": "82486e4a45363fb54dfe2c3bdbc83c1dad3d64b52e5dafa87243f6d3481c14cd"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/supplementary_guidance/6275deec68e8e7111541.txt",
+      "bytes": 7037,
+      "sha256": "ba6230a112846b7862cdc06fc28099e2fc4c2e9b1159b184245ad3f539852557"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/supplementary_guidance/6ccadedbe867dd74d152.html",
+      "bytes": 5763,
+      "sha256": "82ac19c4610284ce2ca7cd9abe05473c772ab2376d64cd343a215f4e1702b818"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/supplementary_guidance/6ccadedbe867dd74d152.txt",
+      "bytes": 57,
+      "sha256": "e10c35a22771cd291da94d04342f13ff857b1dd126efaa0a039ffa7b2459187f"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/supplementary_guidance/82acbf10ae85d53202fb.html",
+      "bytes": 5857,
+      "sha256": "4456752e55273ccf2919c42adebaccce6a7cf8da4c419326a9a4e89ea0152a77"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/supplementary_guidance/82acbf10ae85d53202fb.txt",
+      "bytes": 57,
+      "sha256": "e10c35a22771cd291da94d04342f13ff857b1dd126efaa0a039ffa7b2459187f"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/supplementary_guidance/83aebea1c1b9bed94736.html",
+      "bytes": 80695,
+      "sha256": "bcb4f04b7365e327d44dea31d8ca82051344b69616d11cde8f63a7865f636987"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/supplementary_guidance/83aebea1c1b9bed94736.txt",
+      "bytes": 2975,
+      "sha256": "8b5b1fc979008b979445282858b7dc46a3c8fd2c121d63461b366375550e0eb9"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/supplementary_guidance/98bd5758cf0543172759.html",
+      "bytes": 77584,
+      "sha256": "bb253e927d07f5db115c62e2c75b41fc31fbe3e59d69b6c5f7beb9ad3912683a"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/supplementary_guidance/98bd5758cf0543172759.txt",
+      "bytes": 6701,
+      "sha256": "d2a92288a211c8e0d2d2c096a0a49c4a89d2bc5c5aedec9b833f2b0fbfacd7cf"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/supplementary_guidance/AI_Contextual_Relevance_Notes.json",
+      "bytes": 9504,
+      "sha256": "1e45a7eedb5ad9cc841d975c82e124b8e5bda8be3d63305839fab231733a280e"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/supplementary_guidance/af089c5fe170f4808dbe.html",
+      "bytes": 213242,
+      "sha256": "db94cf69a3b806fbc215f420a6b76192c5c84918ae0f4713d71180d6e7abc426"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/supplementary_guidance/af089c5fe170f4808dbe.txt",
+      "bytes": 48676,
+      "sha256": "a1827a63bcf04de23b89e41003e8724edc54fd6abaa0d5fc39a054327aedd5de"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/supplementary_guidance/ce0c4d6e508abb43c59d.html",
+      "bytes": 66305,
+      "sha256": "ac3317b770129a85f4c9b3cf2ff3137ba5a78141ea82ce06bb258e1ed5723abd"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/supplementary_guidance/ce0c4d6e508abb43c59d.txt",
+      "bytes": 3663,
+      "sha256": "881cfa7d3c700dff6ffca75f4f292aa99ccc11424f0b06fa737dd3349f445fe1"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/supplementary_guidance/cefcbfdf40132c146647.html",
+      "bytes": 83840,
+      "sha256": "44fa50da1c956053c46c7f430327bd09d91dff54962692e0068ad200b5996b55"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/supplementary_guidance/cefcbfdf40132c146647.txt",
+      "bytes": 4795,
+      "sha256": "ac1f58bd41e70518f3760818d1d0fac9d35f968f675b5f3680971be6b34d387d"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/supplementary_guidance/record_guidance_links.json",
+      "bytes": 5313,
+      "sha256": "cbee79372d05e90694f2844f452910b396e75669c36d770c1ed9cd34ddf91544"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/supplementary_guidance/retrieval_manifest.json",
+      "bytes": 7410,
+      "sha256": "18b87e00f27414f527e77e15b1e81d9b80fe12bb721b3f16719a65c404cecd8c"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/supplementary_guidance/status.json",
+      "bytes": 288,
+      "sha256": "1f9f2e268a69b48d053a152229f021f593c52f0153daeb16326416957c39adf0"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/tables/RQ1_T1.csv",
+      "bytes": 267,
+      "sha256": "84f1e42458ac75caff8a2973ab7484d52e79309f740fcf13647e2ce094fa2eea"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/tables/RQ1_T2.csv",
+      "bytes": 1644,
+      "sha256": "32d3864cbc8df1afba19615ac1a3f8e09079cc23a75f65acbc808b3f74dc2564"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/tables/RQ2_T1.csv",
+      "bytes": 744,
+      "sha256": "efe32a9ec316ea0d4e3b0c3ff954448343850968c3d956bade9cdc62bfbcf7e4"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/tables/RQ2_T2.csv",
+      "bytes": 7901,
+      "sha256": "70db94c14217efa1dedfa2965c39a7d2e078d99b633b19883a32b19be2afbf50"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/tables/RQ3_T1.csv",
+      "bytes": 487,
+      "sha256": "9ee94f7bbc0627d5326b089ebec4c7e1e0c239b9724bf7ec501c11675cb06439"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/tables/RQ3_T2.csv",
+      "bytes": 2431,
+      "sha256": "0800456945a7910e1e86ccf6d3eac083ae4003200d6a38088d95df0f4f60913d"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/tables/RQ4_T1.csv",
+      "bytes": 580,
+      "sha256": "54b036a1e91d32c7df5226ee31134d317eac1907e38dc4e908e326492763b761"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/tables/RQ4_T2.csv",
+      "bytes": 2789,
+      "sha256": "4828d4149171d6ada02bdd8aad05c68e0ee4c760e1fb99105eb2ecc47bab6a0a"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/tables/RQ5_T1.csv",
+      "bytes": 300,
+      "sha256": "4e3393f10466db03c761bb5737ac18c1854a222673370eac3b30cfbb5b069c56"
+    },
+    {
+      "path": "atrs_results_ai_assisted_lexical_census_20261127T100457021747Z/tables/RQ5_T2.csv",
+      "bytes": 1841,
+      "sha256": "d5ff50bcbba6d9e311ba5568ec54728a7bfa70c2f29a904d6e683808ea075656"
+    },
+    {
+      "path": "build_provenance.json",
+      "bytes": 407,
+      "sha256": "9658efc96b6bd8a9153f259f93e82fc22ee65af9c49fb1fa124fb11a4f1cf1ea"
+    },
+    {
+      "path": "history/Original_0.2.1_Verified_Kaggle.zip",
+      "bytes": 9977727,
+      "sha256": "d636b5fdda102b26fb93b607a1167ac6e0397a3233121c2a73a140bb53bed656"
+    },
+    {
+      "path": "history/Original_Research_Proposal.docx",
+      "bytes": 467517,
+      "sha256": "291d1b447756583598f9a275626481db9c051a589d3314a6df4cec5f0712c9a2"
+    },
+    {
+      "path": "publication_status.json",
+      "bytes": 1350,
+      "sha256": "cee4fb36af28f4825ace2089f20537b03729a2856c03275cc26f5b4c3a59b706"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 190,
+      "sha256": "507bc00c686ebed2cd76fcb3d01aebb75a1650078fe3b411cfcf4e245ba05f38"
+    },
+    {
+      "path": "reviewer_forms/Dheeraj_ATRS_Review_Form.xlsx",
+      "bytes": 296322,
+      "sha256": "d1fd30034d957be47cb5e86564dac5414c53e9979aae9cd04b53e0564d288ae9"
+    },
+    {
+      "path": "reviewer_forms/Faith_ATRS_Review_Form.xlsx",
+      "bytes": 279855,
+      "sha256": "c63ab777aabca8712dcd852e27fe4dd868fa1102eb07b536e828525aaf8139c8"
+    },
+    {
+      "path": "reviewer_forms/HOW_TO_COMPLETE.txt",
+      "bytes": 983,
+      "sha256": "bea4156d064a59041a95e423f2d7d1e80db89d27b4f89be360c0fb37924775db"
+    },
+    {
+      "path": "reviewer_forms/dheeraj_review.csv",
+      "bytes": 2346365,
+      "sha256": "dddcc2e2b52cf54895df1634b1803418bab4d6dcfd356aef7b1c7d4b7f303beb"
+    },
+    {
+      "path": "reviewer_forms/faith_review.csv",
+      "bytes": 2241170,
+      "sha256": "d35be812271b4e0d4dc3c7c66a602e0e5b52d57e2755178cecfecc02d4520e9e"
+    },
+    {
+      "path": "run_lexical.py",
+      "bytes": 1822,
+      "sha256": "004c3d99bc89b3eb6c794a8a431e1e395112759da2390f1f2af31da53f937183"
+    },
+    {
+      "path": "tests/test_additional.py",
+      "bytes": 10756,
+      "sha256": "e145381f3ab6831c5964de4ef2d7a935e3d30db4bc358a97accb688d6dede116"
+    },
+    {
+      "path": "tests/test_validation_review.py",
+      "bytes": 5485,
+      "sha256": "159bccc2628bc32c0ba9faa8172300ed8c90ee796a7419d5c25b636aa376ed5d"
+    },
+    {
+      "path": "validation/CODEBOOK.md",
+      "bytes": 8125,
+      "sha256": "d8844e7b27883354cb8ad974256c27c49cd3039681aeab4571956b5fd7baaee0"
+    },
+    {
+      "path": "validation/Reviewer_A_blank.csv",
+      "bytes": 649820,
+      "sha256": "6974154c676238aa9ff6573af7f1438b9b23f7eae7f0dce7cadbd531a5c4f69a"
+    },
+    {
+      "path": "validation/Reviewer_B_blank.csv",
+      "bytes": 649820,
+      "sha256": "6974154c676238aa9ff6573af7f1438b9b23f7eae7f0dce7cadbd531a5c4f69a"
+    },
+    {
+      "path": "validation/source_context.csv",
+      "bytes": 3363431,
+      "sha256": "b95dedc465c864c79e8fad4603ffc51ac2d2a0b0e4dabe0361a3a855bbc7038f"
+    },
+    {
+      "path": "validation/validation_status.json",
+      "bytes": 736,
+      "sha256": "969d29c4a59abd75c719604593ee15b062e991d35865ffd0d3920aaefabc34e4"
+    },
+    {
+      "path": "validation_review.py",
+      "bytes": 24591,
+      "sha256": "1e99a8b7e7a3ef9d4429ec13aed0c71ccb2bc2a13b59abd4448e5ef3560d7811"
+    },
+    {
+      "path": "verify_release.py",
+      "bytes": 829,
+      "sha256": "71d41ae6c4413978e09794fd7bf97c2ad88d148bdd3e4b27c3c4f82616ebda82"
+    }
+  ],
+  "validation_update": "2026-11-27: reviewer Excel and CSV forms marked completed on author confirmation; validator check passed",
+  "kaggle_update": "Added verified Kaggle executed notebook and separate target journal note."
+}

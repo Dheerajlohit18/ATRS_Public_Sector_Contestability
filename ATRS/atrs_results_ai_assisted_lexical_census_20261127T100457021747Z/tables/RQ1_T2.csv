@@ -1,0 +1,11 @@
+channel,requirements,reviewer,scope,timing,remedy,escalation,records,percent_of_analytical_records,analysis_status
+not_detected,not_detected,not_detected,not_detected,not_detected,not_detected,not_detected,113,73.85620915032679,AUTOMATED LEXICAL CENSUS | 153 published records
+not_detected,not_detected,not_detected,detected,not_detected,not_detected,not_detected,7,4.57516339869281,AUTOMATED LEXICAL CENSUS | 153 published records
+detected,not_detected,not_detected,not_detected,not_detected,not_detected,not_detected,5,3.2679738562091503,AUTOMATED LEXICAL CENSUS | 153 published records
+not_detected,not_detected,detected,not_detected,not_detected,not_detected,not_detected,5,3.2679738562091503,AUTOMATED LEXICAL CENSUS | 153 published records
+detected,detected,detected,detected,detected,not_detected,not_detected,2,1.3071895424836601,AUTOMATED LEXICAL CENSUS | 153 published records
+detected,not_detected,detected,detected,not_detected,not_detected,detected,2,1.3071895424836601,AUTOMATED LEXICAL CENSUS | 153 published records
+detected,not_detected,not_detected,detected,not_detected,not_detected,not_detected,2,1.3071895424836601,AUTOMATED LEXICAL CENSUS | 153 published records
+not_detected,not_detected,detected,detected,not_detected,not_detected,detected,2,1.3071895424836601,AUTOMATED LEXICAL CENSUS | 153 published records
+not_detected,not_detected,detected,not_detected,not_detected,not_detected,detected,2,1.3071895424836601,AUTOMATED LEXICAL CENSUS | 153 published records
+not_detected,not_detected,not_detected,not_detected,not_detected,not_detected,detected,2,1.3071895424836601,AUTOMATED LEXICAL CENSUS | 153 published records
